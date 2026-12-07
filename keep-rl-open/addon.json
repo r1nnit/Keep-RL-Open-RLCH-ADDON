@@ -1,0 +1,33 @@
+{
+  "id": "keep-rl-open",
+  "name": "Keep RL Open",
+  "author": "r1nnit",
+  "version": "1.1.0",
+  "description": "Rocket League stays open after a series and after training, instead of closing; the next match or drill starts in the open game.",
+  "game": "0.2.0-beta.35",
+  "license": "MIT",
+  "main": "main.js",
+  "ui": [
+    "ui.js"
+  ],
+  "default": false,
+  "requires": [],
+  "conflicts": [],
+  "group": null,
+  "order": 100,
+  "menu": false,
+  "careers": [
+    "manager",
+    "player"
+  ],
+  "lang": {
+    "fr": {
+      "Keep RL Open": "Garder RL ouvert",
+      "Keep Rocket League open": "Garder Rocket League ouvert",
+      "The hub still restarts the game when it has to, for example to put up or take down an event poster in the arena.": "Le hub redémarre quand même le jeu quand c'est nécessaire, par exemple pour poser ou retirer une affiche d'événement dans l'arène.",
+      "After a series, Rocket League stays open where the last game ended instead of closing, and the next match starts in the open game, just like between the games of a series.": "Après une série, Rocket League reste ouvert là où le dernier match s'est terminé au lieu de se fermer, et le match suivant démarre dans le jeu déjà ouvert, comme entre les matchs d'une série.",
+      "Rocket League stays open after a series and after training, instead of closing; the next match or drill starts in the open game.": "Rocket League reste ouvert après une série et après l'entraînement au lieu de se fermer ; le match ou l'exercice suivant démarre dans le jeu déjà ouvert.",
+      "After training, Rocket League stays open too: the hub comes back straight away and the game stays where the drill ended, ready for the next drill or match.": "Après l'entraînement aussi, Rocket League reste ouvert : le hub revient tout de suite et le jeu reste là où l'exercice s'est terminé, prêt pour l'exercice ou le match suivant."
+    }
+  }
+}
