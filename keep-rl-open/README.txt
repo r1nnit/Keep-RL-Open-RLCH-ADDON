@@ -1,5 +1,5 @@
 Keep RL Open 1.1.0 - an RLC Hub Addon Manager addon by r1nnit
-For RL Career Hub 0.2.0-beta.35 and later - manager and player careers - MIT license
+For RL Career Hub 0.2.0-beta.38 - manager and player careers - MIT license
 
 After a series the hub closes Rocket League, so every new series starts with the game launching again.
 With this addon, Rocket League stays open where the last game ended, and the RLBot server keeps running, so the

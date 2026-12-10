@@ -1,6 +1,6 @@
 # Keep RL Open — an RLC Hub Addon Manager addon
 
-By **r1nnit** · for RL Career Hub 0.2.0-beta.35 and later · manager and player careers · MIT license
+By **r1nnit** · for RL Career Hub 0.2.0-beta.38 · manager and player careers · MIT license
 
 The hub closes Rocket League after every series and after every training drill, so the game keeps launching
 again. With this addon it stays open.
